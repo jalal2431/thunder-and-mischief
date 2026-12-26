@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root,
+[data-realm="eternity"] {
+  --bg: #06070b;
+  --surface: #0d1018;
+  --accent-thunder: #f5c451;
+  --accent-stories: #18e09b;
+  --text: #f7f6f2;
+}
+
+[data-realm="thunder"] {
+  --bg: #050811;
+  --surface: #0d1526;
+  --accent-primary: #f5c451;
+  --accent-glow: #e6f4ff;
+  --text: #f3efe6;
+}
+
+[data-realm="stories"] {
+  --bg: #040a09;
+  --surface: #0a1a16;
+  --accent-primary: #18e09b;
+  --accent-glow: #5cf2c7;
+  --text: #e8f3ee;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent-primary, #f5c451);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #06070b;
+  background: #f5c451;
+}
